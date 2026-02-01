@@ -33,6 +33,8 @@ ALLOWED_HOSTS = []
 INSTALLED_APPS = [
     # My apps
     'blog',
+    'pizzas',
+    'meal_plans',
     # Django apps
     'django.contrib.admin',
     'django.contrib.auth',

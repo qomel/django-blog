@@ -20,5 +20,9 @@ class Entry(models.Model):
         verbose_name_plural = 'entries'
     
     def __str__(self):
-        """Zwraca reprezentacje modleu w postaci ciagu tekstowego."""
-        return f"{self.text[:50]}..."
+        """Zwraca reprezentacje modleu w postaci ciagu tekstowego i po 50 znakach
+        daje ..."""
+        if len(self.text) > 50:
+            return f"{self.text[:50]}..."
+        else:
+            return self.text

@@ -1,0 +1,14 @@
+{% extends 'pizzas/base.html' %}
+
+{% block content %}
+    <p> Dodatki do pizzy: </p>
+
+    <ul>
+        {% for toppings in topping %}
+            <li>{{ toppings.name }} </li>
+        {% empty %}
+            <li>Brak dostępnych dodatków.</li>
+        {% endfor %}
+    </ul>
+
+{% endblock content %}

@@ -1,0 +1,17 @@
+{% extends 'pizzas/base.html' %}
+
+{% block content %}
+
+    <p> Pizze: </p>
+    
+    <ul>
+        {% for pizza in pizzas %}
+            <li>
+                <a href="{% url 'pizzas:toppings' pizza.id %}">{{ pizza.name }}</a>
+            </li>
+        {% empty %}
+            <li>Brak dostępnych pizz.</li>
+        {% endfor %}
+    </ul>
+
+{% endblock content %}

@@ -1,0 +1,17 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+
+    <p> Tematy bloga</p>
+
+    <ul>
+        {% for topic in topics %}
+            <li>
+                <a href="{% url 'blog:topic' topic.id %}">{{ topic.text }}</a>
+            </li>
+        {% empty %}
+            <li>Brak dostępnych tematów.</li>
+        {% endfor %}
+    </ul>
+
+{% endblock content %}
